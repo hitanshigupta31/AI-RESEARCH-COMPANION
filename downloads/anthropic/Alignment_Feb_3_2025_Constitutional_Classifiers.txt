@@ -1,0 +1,6 @@
+Title:    Alignment Feb 3, 2025 Constitutional Classifiers: Defending against universal jailbreaks These classifiers filter the overwhelming majority of jailbreaks while maintaining practical deployment. A prototype withstood over 3,000 hours of red teaming with no universal jailbreak discovered.
+Date:     Mar 18, 2026
+Category: Societal Impacts
+Source:   https://www.anthropic.com/research/constitutional-classifiers
+
+Application error: a client-side exception has occurred while loading www.anthropic.com (see the browser console for more information).

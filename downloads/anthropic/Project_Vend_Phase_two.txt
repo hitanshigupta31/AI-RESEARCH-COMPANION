@@ -1,0 +1,6 @@
+Title:    Project Vend: Phase two
+Date:     Mar 18, 2026
+Category: Societal Impacts
+Source:   https://www.anthropic.com/research/project-vend-2
+
+Application error: a client-side exception has occurred while loading www.anthropic.com (see the browser console for more information).

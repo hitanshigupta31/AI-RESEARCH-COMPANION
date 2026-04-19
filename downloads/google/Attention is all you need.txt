@@ -1,0 +1,5 @@
+Title:   Attention is all you need
+Source:  Local upload — AIAYN.pdf
+Company: Google
+
+[Content indexed from: C:\Users\hitan\AppData\Local\Temp\gradio\20dc64ec55ce7e2bb65c3e160d1eddf85e2088d929fa071d7bf1994e922ed976\AIAYN.pdf]
